@@ -114,3 +114,7 @@ Usage: user <get|show>
 
 ### Terminal UI (Edit / New / Mock)
 ![TUI Edit Expense](docs/edit.gif)
+
+Example of an itemized mock expense with percentage-based splits and per-person totals:
+
+![Terminal expense editor with itemized split amounts and per-person totals](docs/percentage-split-applied.png)
